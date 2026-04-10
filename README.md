@@ -8,22 +8,22 @@ This repo is the rest of it. The firmware that took three days to debug. The PCB
 
 ## What's Here
 
-### ⚡ Embedded Systems
+### Embedded Systems
 This is where most of my energy goes, so it gets the most space. Firmware in C/C++ and Python for bare-metal and RTOS targets — STM32, ESP32, Raspberry Pi, Pico, Arduino. IoT devices talking over MQTT with offline resilience, edge computing setups doing local inference, embedded Linux with device drivers and systemd services. Real-time video streaming with GStreamer and WebRTC. There's also a good amount of testing material here — soak tests, hardware-in-the-loop setups, Wireshark captures, and the notes that came out of all of it.
 
-### 🔌 Electronics Engineering
+### Electronics Engineering
 Schematics, PCB layouts — including multi-layer boards — and everything that happens after you send the Gerbers off. Power electronics, battery management systems, USB-C Power Delivery, bring-up procedures, validation results, and failure analysis. The design decisions that didn't make it into a final report but are worth keeping around.
 
-### 🤖 Robotics
+### Robotics
 ROS2, SLAM, Nav2, LIDAR-based autonomous navigation, and the satisfying challenge of making a robot do what you actually intended. Some of this overlaps with embedded and computer vision work — TensorFlow Lite, OpenCV, edge AI inference — and that overlap is where things get interesting.
 
-### 🌐 Web Development
+### Web Development
 Backend APIs, frontend dashboards, and full-stack builds that usually exist to support a hardware project — real-time telemetry interfaces, monitoring dashboards, WebSocket endpoints. Node.js, React, FastAPI, PostgreSQL. Not my primary domain, but a field I keep coming back to when a project needs it.
 
-### 📡 Networking
+### Networking
 Protocol analysis, MQTT architecture, WebRTC signaling, Wireshark sessions, and infrastructure setups worth documenting. Networking tends to be invisible when it works and painful when it doesn't — this section is mostly the painful parts turned into useful notes.
 
-### 🔬 Nanoscience & Materials Engineering
+### Nanoscience & Materials Engineering
 Work from an earlier chapter — fabricating solar cells and nanostructures at ETU LETI in Saint-Petersburg, simulating physical, electrical, and optical properties, and spending real time in cleanrooms with PVD, MBE, and photolithography. Tools: SCAPS-1d, AforsHET, COMSOL Multiphysics, ANSYS Lumerical. Specialized work I'm proud of and didn't want to leave undocumented.
 
 ---
